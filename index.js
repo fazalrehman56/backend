@@ -1,1 +1,10 @@
-console.log("hello world");
+const express = require('express');
+const app = express();
+const port = 3000;
+
+app.get("/",(req,res)=>{
+    res.send("hello guyzz")
+})
+app.listen(port,()=>{
+console.log(`my app is listening port ${port}`)
+})
