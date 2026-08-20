@@ -1,0 +1,15 @@
+{
+  "name": "firsttimebackend",
+  "version": "1.0.0",
+  "description": "just testing stuff",
+  "keywords": [
+    "test"
+  ],
+  "license": "ISC",
+  "author": "fazal rehman",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
